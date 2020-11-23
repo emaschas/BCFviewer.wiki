@@ -1,0 +1,15 @@
+h1. BCFviewer
+
+@BCFviewer@ is a Windows application that reads a BCF file and displays its content in a form.
+
+h1. BCF files
+
+BCF files are exported from 3D model review softwares and contain the topics and comments without the model itself.
+See "BIM Collaboration Format (BCF)":https://technical.buildingsmart.org/standards/bcf/ from "BuildingSmart.org":https://www.buildingsmart.org/
+
+An example of BCF file is supplied for tests : "sample.bcfzip":../blob/main/Sample.bcfzip
+
+h1. Screenshot
+
+Here is a screenshot of the application :
+!https://github.com/emaschas/BCFviewer/blob/main/Screenshot.png!
