@@ -2,6 +2,8 @@ h1. BCFviewer
 
 @BCFviewer@ is a Windows application that reads a BCF file and displays its content in a form.
 
+The documentation is available "here":https://emaschas.github.io/BCFviewer/
+
 h1. BCF files
 
 BCF files are exported from 3D model review softwares and contain the topics and comments without the model itself.
