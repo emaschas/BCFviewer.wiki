@@ -17,3 +17,8 @@ Here is a screenshot of the application :
 h2. Documentation
 
 The viewer is based on a C# class explained in "these pages":https://emaschas.github.io/BCFviewer/.
+
+h2. Executable
+
+Executables can be found in "Releases":https://github.com/emaschas/BCFviewer/releases.
+They are built for netcoreapp3.1
