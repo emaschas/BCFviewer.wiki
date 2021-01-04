@@ -12,7 +12,7 @@ An example of BCF file is supplied for tests : "Example.bcfzip":../blob/main/Exa
 h2. Screenshot
 
 Here is a screenshot of the application :
-!https://github.com/emaschas/BCFviewer/blob/main/Screenshot.png!
+!https://github.com/emaschas/BCFviewer/blob/main/Images/Screenshot.png!
 
 h2. Documentation
 
