@@ -1,11 +1,10 @@
-# Summary
+# BCFviewer
 
-### [Documentation](https://github.com/emaschas/BCFviewer/wiki)
+## [Summary](https://github.com/emaschas/BCFviewer/wiki)
 - [BCF Files](https://github.com/emaschas/BCFviewer/wiki#BCF-Files)
-- [Overview](https://github.com/emaschas/BCFviewer/wiki#Navisworks-BCFviewer-overview)
-- [Installation](https://github.com/emaschas/BCFviewer/wiki#installation)
+- [Overview](https://github.com/emaschas/BCFviewer/wiki#Overview)
+- [Installation](https://github.com/emaschas/BCFviewer/wiki#Installation)
 - [User manual](https://github.com/emaschas/BCFviewer/wiki#User-manual)
-- [Documentation](https://github.com/emaschas/BCFviewer/wiki#Documentation)
 
 ### [Documentation of the C# classes](https://emaschas.github.io/BCFviewer/)
 
